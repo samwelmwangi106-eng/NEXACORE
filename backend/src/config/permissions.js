@@ -1,4 +1,5 @@
 const PERMISSIONS = [
+  ['organisation.read', 'View organisation profile and membership'],
   ['organisation.update', 'Update organisation profile and settings'],
   ['members.read', 'View organisation members'],
   ['members.manage', 'Invite and manage organisation members'],
